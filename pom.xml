@@ -526,7 +526,7 @@
 		<dependency>
 			<artifactId>jenkins-multijob-plugin</artifactId>
 			<groupId>org.jenkins-ci.plugins</groupId>
-			<version>1.30</version>
+			<version>669.v9d96a_d9c71b_0</version>
 			<optional>true</optional>
 		</dependency>
 
